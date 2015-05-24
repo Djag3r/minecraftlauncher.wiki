@@ -1,1 +1,1 @@
-Welcome to the minecraftlauncher wiki!
+Welcome to the GameFuN Minecraft Launcher wiki!
