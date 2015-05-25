@@ -1,0 +1,2 @@
+Q: **What i need to start Minecraft Launcher? && Minecraft Launcher doesn't work, what's wrong?**                                     
+A: _To start Minecraft Launcher you must have .NET Framework 4.0 or higher, cause programm was writed on C#_
